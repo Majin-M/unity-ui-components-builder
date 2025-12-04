@@ -1,3 +1,4 @@
+import { getProjects } from './helper.js';
 const app = document.getElementById('app');
 const btnModal = document.getElementById('createProjectBtn');
 const form = document.getElementById('myForm');
@@ -29,6 +30,7 @@ const navigation = async (route) => {
 
     initPageDashboardPage()
 }
+console.log(getProjects())
 
 document.addEventListener('click',  (e) => {
     if(e.target.matches('[data-link]')) {
